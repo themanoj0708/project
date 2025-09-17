@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Animal Resources - Pet Health Care Support</title>
+    <link rel="stylesheet" href="pet.css">
+</head>
+<body>
+     <header>
+  <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Pet Health Logo" />
+  <h1>Pet Health Care Support</h1>
+</header>
+<nav>
+  <button id="nav-home" class="active">Home</button>
+  <button id="nav-stores">Stores and Clinics</button>
+  <button id="nav-resources">Resources</button>
+  <button id="nav-profile">Profile</button>
+  <button id="nav-ask-ai">Ask AI</button>
+  <button id="nav-login" style="margin-left: auto; padding-right: 30px;">Login</button>
+    </nav>
+    
+    <div class="container">
+        <h2>Animal Resources</h2>
+        <div class="animal-row">
+            <div class="animal-card">
+                <h3>Dog</h3>
+                <img class="block-image" src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"/>
+               <p>Health tips, breed info, vaccination schedule, and grooming resources.</p>
+            </div>
+            <div class="animal-card">
+                <h3>Cat</h3>
+                <div>
+                    <img src="C:\Users\satis\OneDrive\Pictures\Saved Pictures\Screenshots">
+                </div>
+                <p>Nutrition guidelines, litter box training, common health issues, playful activities.</p>
+            </div>
+            <div class="animal-card">
+                <h3>Cow</h3>
+                <img class="block-image" src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"/>
+                <p>Breed details, milking process, disease prevention, shelter recommendations.</p>
+            </div>
+            <div class="animal-card">
+                <h3>Buffalo</h3>
+                <img class="block-image" src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"/>
+                <p>Fodder info, breed types, vaccination chart, housing safety, grooming needs.</p>
+            </div>
+            <div class="animal-card">
+                <h3>Horse</h3>
+                <img class="block-image" src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"/>
+                <p>Feeding schedules, hoof care, activity guidelines, training resources.</p>
+            </div>
+            <div class="animal-card">
+                <h3>Love Birds</h3>
+                <img class="block-image" src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"/>
+                <p>Feeding needs, cage setup, breeding information, safe exercise.</p>
+            </div>
+            <div class="animal-card">
+                <h3>Emergency Preparedness</h3>
+                <img class="block-image" src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"/>
+                   <p>Always keep a pet emergency kit with essentials and practice evacuation routes to be ready for unexpected events.</p>
+            </div>
+            <div class="animal-card">
+                <h3>Donate now</h3>
+                <img class="block-image" src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"/>
+                <br>
+                <a href="http://">Click here to donate</a>
+            </div>
+            <div class="animal-card">
+                <h3>Official Government Website</h3>
+                <img class="block-image" src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"/><br>
+                 <a href="https://share.google/UUOWE1eE58P9dYybl">Click Here To View</a>
+            </div>
+            </div>
+        </div>
+</body>
+</html>
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+}
+
+.navbar {
+    background-color: #39a863;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 40px;
+}
+
+.nav-title {
+    font-size: 1.6em;
+    font-weight: 60;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    margin: 0 15px;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.nav-login button {
+    background: #fff;
+    color: #39a863;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 5px #338F54;
+    transition: background 0.2s;
+}
+
+.nav-login button:hover {
+    background: #e0ffe8;
+}
+
+.container {
+    width: 90%;
+    margin: 36px auto;
+    background: #fff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 2px 14px rgba(70, 140, 103, 0.13);
+}
+
+h2 {
+    color: #338F54;
+    margin-bottom: 22px;
+}
+
+.animal-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: space-between;
+}
+
+.animal-card {
+    background: #eafdf0;
+    border: 2px solid #39a863;
+    border-radius: 12px;
+    padding: 32px;
+    width: calc(25% - 24px);
+    box-sizing: border-box;
+    box-shadow: 0 2px 10px rgba(100,200,150,0.08);
+    margin-bottom: 20px;
+    transition: box-shadow 0.2s, border 0.2s;
+}
+
+.animal-card:hover {
+    box-shadow: 0 6px 22px rgba(57,168,99,0.17);
+    border: 2.4px solid #285f43;
+}
+
+.animal-card h3 {
+    color: #174f33;
+    margin-top: 0;
+}
+
+.animal-card p {
+    margin-bottom: 0;
+    color: #235b40;
+}
+.animal-card img {
+  width: 360px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 10px;
+  border: 2px solid #d4ece3;
+}
